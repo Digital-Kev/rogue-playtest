@@ -1,7 +1,7 @@
 // Build placeholders are replaced by qa/build-service-worker.mjs.
-const VERSION = "952b9d48e64c06c5";
+const VERSION = "2354b8ec84b11fb0";
 const FILES = ["./","index.html","manifest.webmanifest","game.js","style.css","cards.png","rogue.png","styles.png","realms.png","neon-hero.webp","neon-logo.webp","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","portraits/00.webp","portraits/01.webp","portraits/02.webp","portraits/03.webp","portraits/04.webp","portraits/05.webp","portraits/06.webp","portraits/07.webp","portraits/08.webp","portraits/09.webp","portraits/10.webp","portraits/11.webp","portraits/12.webp","portraits/13.webp","portraits/14.webp","portraits/15.webp","portraits/16.webp","portraits/17.webp","portraits/18.webp","portraits/19.webp","portraits/20.webp"];
-const CORE = ["./","game.js?v=1a244937f488","style.css?v=e0aaf68c7685","manifest.webmanifest","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","neon-hero.webp","neon-logo.webp","portraits/20.webp","styles.png","realms.png"];
+const CORE = ["./","game.js?v=071dd84800e5","style.css?v=430c63ac9e34","manifest.webmanifest","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","neon-hero.webp","neon-logo.webp","portraits/20.webp","styles.png","realms.png"];
 const ROOT = self.registration.scope;
 const PREFIX = "rogue-app-" + new URL(ROOT).pathname + "-";
 const CACHE = PREFIX + VERSION;
